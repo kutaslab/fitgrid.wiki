@@ -8,3 +8,7 @@
 6. Delete remote and local branch.
 
 Periodically rebase `master` onto `dev`. 
+
+# Push to PyPi/release
+
+Only from master.
