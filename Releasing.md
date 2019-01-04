@@ -9,7 +9,10 @@ twine upload dist/*
 5. `conda`:
 ```bash
 conda-build -c aportnoy conda
-conda convert --platform all ~/anaconda/conda-bld/linux-64/fitgrid.tar.bz2 -o outputdir/
+mkdir conda_build
+cd conda_build
+cp  -r ~/.conda/envs/fitgrid_compat/conda-bld/linux-64 .
+conda convert --platform all linux-64/fitgrid.tar.bz2
 anaconda login
-anaconda upload paths_to_package_builds
+anaconda upload ./**/*.tar.bz2
 ```
