@@ -8,7 +8,7 @@ twine upload dist/*
 ```
 5. `conda`:
 ```bash
-conda-build -c aportnoy conda
+conda-build -c kutaslab conda
 mkdir conda_build
 cd conda_build
 cp  -r ~/.conda/envs/fitgrid_compat/conda-bld/linux-64 .
