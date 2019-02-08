@@ -14,5 +14,5 @@ cd conda_build
 cp  -r ~/.conda/envs/fitgrid_compat/conda-bld/linux-64 .
 conda convert --platform all linux-64/fitgrid.tar.bz2
 anaconda login
-anaconda upload ./**/*.tar.bz2
+anaconda upload -u kutaslab ./**/*.tar.bz2
 ```
