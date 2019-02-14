@@ -6,11 +6,12 @@
 python3 setup.py sdist bdist_wheel
 twine upload dist/*
 ```
-5. `conda`:
+5. `conda` (instructions specific to MKGPU):
 ```bash
 conda-build -c kutaslab conda
 mkdir conda_build
 cd conda_build
+mkdir linux-64
 cp  -r ~/.conda/envs/fitgrid_compat/conda-bld/linux-64 .
 conda convert --platform all linux-64/fitgrid.tar.bz2
 anaconda login
