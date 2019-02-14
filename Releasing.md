@@ -17,3 +17,4 @@ conda convert --platform all linux-64/fitgrid.tar.bz2
 anaconda login
 anaconda upload -u kutaslab ./**/*.tar.bz2
 ```
+Having modified proxy settings (e.g. in Firefox) might interfere with the upload.
