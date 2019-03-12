@@ -1,4 +1,4 @@
-1. Update version numbers in `meta.yaml`, `setup.py` and `__init__.py` (the `__version__` variable).
+1. Update version numbers in `meta.yaml`, `setup.py` and `__init__.py` (the `__version__` variable) and docs/source/conf.py.
 2. Commit and push with message `Release x.x.x.`.
 3. Publish release on GitHub.
 4. `pip`:
