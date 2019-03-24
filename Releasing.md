@@ -1,8 +1,9 @@
 1. Update version numbers in
   - `meta.yaml`
-  - `setup.py`
   - `__init__.py` (the `__version__` variable)
   - `docs/source/conf.py`
+Note: setup.py imports the version from __init__.py during installation
+
 2. Commit and push with message `Release x.x.x.`.
 3. Publish release on GitHub.
 4. `pip`:
