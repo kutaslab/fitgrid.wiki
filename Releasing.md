@@ -1,7 +1,6 @@
 1. Update version numbers in
   - `meta.yaml`
   - `__init__.py` (the `__version__` variable)
-  - `docs/source/conf.py`
 
 Note: `setup.py` and `docs/source/conf.py` import the version from `fitgrid/__init__.py` during installation
 
