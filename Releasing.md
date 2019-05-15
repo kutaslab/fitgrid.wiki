@@ -1,17 +1,26 @@
-1. Update version numbers in
+**1. For the GitHub repository**
+
+  1.1 Update version numbers in your local repository  
+
   - `meta.yaml`
   - `__init__.py` (the `__version__` variable)
 
-Note: `setup.py` and `docs/source/conf.py` import the version from `fitgrid/__init__.py` during installation
+  Note: `setup.py` and `docs/source/conf.py` single-source the version number from `fitgrid/__init__.py` during installation
 
-2. Commit and push with message `Release x.x.x.`.
-3. Publish release on GitHub.
-4. `pip`:
+  1.2 Commit and push local version to `GitHub` with message `Release x.x.x.`.  
+  1.3 Publish release on `GitHub`.
+
+**2. For pip:**
 ```bash
 python3 setup.py sdist bdist_wheel
 twine upload dist/*
 ```
-5. `conda` (instructions specific to MKGPU):
+
+**3. For Anaconda Cloud (instructions specific to MKGPU):**
+
+  3.1 activate your fitgrid development conda env, e.g., `fitgrid_compat` in this example.  
+  3.2 From the top of the fitgrid source tree , run  
+
 ```bash
 conda-build -c kutaslab conda
 mkdir conda_build
