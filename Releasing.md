@@ -29,6 +29,7 @@ mkdir linux-64
 cp  -r ~/.conda/envs/fitgrid_compat/conda-bld/linux-64 .
 conda convert --platform all linux-64/fitgrid.tar.bz2
 anaconda login
-anaconda upload -u kutaslab ./**/*.tar.bz2
+anaconda upload -i -u kutaslab ./**/*.tar.bz2
+anaconda logout
 ```
 Having modified proxy settings (e.g. in Firefox) might interfere with the upload, revert them temporarily.
