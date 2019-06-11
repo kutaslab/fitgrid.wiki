@@ -19,7 +19,7 @@ twine upload dist/*
 **3. For Anaconda Cloud (instructions specific to MKGPU):**
 
   3.1 activate your fitgrid development conda env, e.g., `fitgrid_compat` in this example.  
-  3.2 From the top of the fitgrid source tree , run  
+  3.2 From the top of the fitgrid source tree , do this. Note `fitgrid.tar.bz2` is an example, the real file should have a version number
 
 ```bash
 conda-build -c kutaslab conda
