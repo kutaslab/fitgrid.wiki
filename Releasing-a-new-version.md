@@ -4,7 +4,7 @@ Release strings semantically versioned Major.Minor.Patch as N.N.N
 
 1. There are two places to update the N.N.N version numbers in your local repository, they must match exactly: 
 
-  - `meta.yaml` {% set version = "0.4.8" %}
+  - `meta.yaml` `{% set version = "0.4.8" %}`
   - `__init__.py`  `__version__ = "0.4.8"`
 
 
