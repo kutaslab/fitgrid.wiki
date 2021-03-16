@@ -1,4 +1,4 @@
-This tutorial assumes that you were provided write access to this repo. If any of the following is not making sense, please [create an issue](https://github.com/kutaslab/fitgrid/issues/new) with your question/suggestion or email Andrey Portnoy at aportnoy@ucsd.edu.
+This tutorial assumes that you are familiar with Python, git, github, and conda. If any of the following is not making sense, please [post an issue](https://github.com/kutaslab/fitgrid/issues/new) with your question/suggestion.
 
 Prerequisites
 -------------
@@ -10,72 +10,68 @@ Prerequisites
 Setup
 -----
 
-1. **Clone** the repository:
+1. **Clone** the latest fitgrid development branch from github:
 
-```bash
-git clone https://github.com/kutaslab/fitgrid.git
-```
+   ```bash
+   git clone --branch dev --single-branch https://github.com/kutaslab/fitgrid.git/dev
+   ```
 
-2. **Create a development environment** from `environment.yml` provided in the repo:
+2. **Checkout** a new working branch (but call it something sensible, not `new-branch`).
 
-```bash
-cd fitgrid
-conda env create -f conda/environment.yml
-```
+   ```bash
+   git checkout -b new-branch
+   ```
 
-This can take a couple minutes and will create an environment called `fitgrid_compat`. When it's done, activate the environment:
+3. **Create and activate a conda development environment**, it will likely take a while to install all the latest fitgrid dependencies.
 
-```bash
-conda activate fitgrid_compat
-```
+   ```bash
+   conda create -n fitgrid_compat -c kutaslab/label/pre-release -c defaults -c conda-forge -c ejolly -y
+   conda activate fitgrid_compat
+   ```
 
-3. **Install** `fitgrid` in development mode, so that `import fitgrid` imports this repo:
+4. **Install** `fitgrid` in development mode so `import fitgrid` imports the changes you make to the source:
 
-```bash
-pip install -e .
-```
+   ```bash
+   pip install -e .
+   ```
 
 Making changes
 --------------
 
-1. Branch off `master`, for example:
+1. If you are working on a new feature or fixing a bug, add tests that will pass when the feature is added or the bug is fixed.
 
-```bash
-git checkout -b new-branch
-```
+2. Make your changes.
 
-2. If you are working on a new feature or fixing a bug, add tests that will pass when the feature is added or the bug is fixed.
+3. Run `pytest` regularly as you are iterating on your feature/bugfix.
 
-3. Make your changes.
+4. `fitgrid` uses a code formatter called Black to enforce a uniform code style. Install it if you don't have it:
 
-4. Run `pytest` regularly as you are iterating on your feature/bugfix.
+    ```bash
+    conda install black
+    ```
+   We use the draconian convention of a maximum line length of 79, so run the following to format your code accordingly:
+   ```bash
+   black -S --line-length=79 .
+   ```
 
-5. `fitgrid` uses a code formatter called Black to enforce a uniform code style. Install it if you don't have it:
+   `-S` is there to allow both single quotes and double quotes for strings.
 
-```bash
-pip install black
-```
-We use the draconian convention of a maximum line length of 79, so run the following to format your code accordingly:
+5. Make sure all tests pass and your code is formatted appropriately. You are almost ready to submit your changes. While you've been working on your branch, someone might have merged something into dev, so you need to ensure you are up-to-date:
 
-```bash
-black -S --line-length=79 .
-```
-`-S` is there to allow both single quotes and double quotes for strings.
-
-6. Make sure all tests pass and your code is formatted appropriately. You are almost ready to submit your changes. While you've been working on your branch, someone might have merged something into master, so you need to ensure you are up-to-date:
-
-```bash
-git checkout master
-git pull
-git checkout - # switch back to your branch
-git rebase master
-```
+   ```bash
+   git checkout dev
+   git pull
+   git checkout - # switch back to your branch
+   git rebase dev
+   ```
 
 7. Assuming the previous step didn't fail, you are now ready to submit your changes and push your branch to the repo:
 
-```bash
-git push --set-upstream origin new-branch
-```
-where `new-branch` is the name of your branch.
+   ```bash
+   git push --set-upstream origin new-branch
+   ```
+   where `new-branch` is the name of your branch.
 
-8. Using the GitHub interface, make a pull request to master. Check the status of the Travis builds at https://travis-ci.org/kutaslab/fitgrid.
+8. Check the Actions tab on https://github.com/kutaslab/fitgrid/actions and make sure your new branch is passing all the Actions tests.
+
+8. If all Actions pass, use the the GitHub interface, and make a pull request to dev.
