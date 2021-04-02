@@ -59,6 +59,7 @@ Each step here triggers Actions CI, make sure all pass before continuing.
 3. Take a deep breath and create a new `github` stable release `M.N.P` with tag `vM.N.P`
 
 Post-release TODOs:
+  * Check Actions pass
   * Verify the M.N.P. conda package is on https://anaconda.org/kutaslab/fitgrid label main.
   * Edit the conda package description for the new upload.
   * Verify the M.N.P. package is on PyPI.
