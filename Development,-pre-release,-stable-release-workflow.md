@@ -54,7 +54,7 @@ Each step here triggers Actions CI, make sure all pass before continuing.
 
 2. Pull branch `dev` to branch `main`
    * Check Actions pass
-   * Check binder builds (if not see [Fix binder](https://github.com/kutaslab/fitgrid/wiki/Fix-binder-demo-conda-environment)
+   * Check binder builds (if not see [Fix binder](https://github.com/kutaslab/fitgrid/wiki/Fix-binder-demo-conda-environment))
 
 3. Take a deep breath and create a new `github` stable release `M.N.P` with tag `vM.N.P`
 
