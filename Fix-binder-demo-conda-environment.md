@@ -2,11 +2,11 @@ The binder badge on README.md runs fitgrid/notebooks/Demo.ipynb in a conda envir
 
 The surest way to get a working conda environment for binder is to conda install fitgrid on a local machine and then export whatever conda creates.
 
-* Install stable or pre-release fitgrid into a **fresh** conda environment:
+* Install conda package for the fitgrid version you want to fix into a **fresh** local conda environment.
 
     stable: ```conda create --name binder_env fitgrid -c kutaslab -c defaults -c conda-forge -c ejolly```  
     pre-release: ```conda create --name binder_env fitgrid -c kutaslab/label/pre-release -c defaults -c conda-forge -c ejolly```
-
+  
 * Export the environment to a YAML file:
 
     ```conda env export --name binder_env > environment.yml```
