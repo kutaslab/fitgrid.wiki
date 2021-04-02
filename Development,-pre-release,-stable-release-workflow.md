@@ -43,6 +43,9 @@ Lather rinse repeat 1-7 for until ready for next stable release.
 
 ### Stable release
 
+Note: If there have been relevant code changes or updated package dependencies in the conda environment the binder Demo.ipynb on branch main
+may break. See [Fix binder demo](https://github.com/kutaslab/fitgrid/wiki/Fix-binder-demo-conda-environment) for what to do before the stable release. 
+
 Note: The exact form of the stable release version string `M.N.P` and matching `vM.N.P` are required to trigger deployment of the M.N.P packages to conda cloud and PyPI, and the docs to gh-pages
 
 Note: You must be signed in to github and anaconda.org to check the Action logs and conda package uploads.
