@@ -45,16 +45,19 @@ Lather rinse repeat 1-7 for until ready for next stable release.
 
 Note: The exact form of the stable release version string `M.N.P` and matching `vM.N.P` are required to trigger deployment of the M.N.P packages to conda cloud and PyPI, and the docs to gh-pages
 
+Note: You must be signed in to github and anaconda.org to check the Action logs and conda package uploads.
 
 Each step here triggers Actions CI, make sure all pass before continuing. 
 
-1. Sign in to github and anaconda.org
-2. On dev branch w/ version `M.N.P.devX`, drop the `.devX` , e.g., 0.5.1.dev2 -> 0.5.1
-3. Check Actions pass
-4. Pull branch `dev` to branch `main`
-5. Check Actions pass
-6. Take a deep breath and create a new `github` stable release `M.N.P` with tag `vM.N.P`
-7. Post-release TODOs:
+1. On **dev** branch w/ version `M.N.P.devX`, drop the `.devX` , e.g., 0.5.1.dev2 -> 0.5.1
+   * Check Actions pass
+
+2. Pull branch `dev` to branch `main`
+   * Check Actions pass
+
+3. Take a deep breath and create a new `github` stable release `M.N.P` with tag `vM.N.P`
+
+Post-release TODOs:
   * Verify the M.N.P. conda package is on https://anaconda.org/kutaslab/fitgrid label main.
   * Edit the conda package description for the new upload.
   * Verify the M.N.P. package is on PyPI.
