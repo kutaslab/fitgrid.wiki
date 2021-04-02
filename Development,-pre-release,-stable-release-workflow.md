@@ -14,7 +14,7 @@ The M.N.P package version string is single sourced in `fitgrid/__init__.py`. The
     __version__ = "0.5.1.dev0"  # dev branch, pre-release  
     __version__ = "0.5.1.dev1"  # dev branch pre-release  
     __version__ = "0.5.1.dev2"  # dev branch pre-release  
-    __versions__ = "0.5.1"  # main branch, tagged release v0.5.1
+    __version__ = "0.5.1"  # main branch, tagged release v0.5.1
     ```
 
 ### Development-Pre-release cycle
