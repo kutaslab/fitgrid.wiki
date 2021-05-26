@@ -38,8 +38,9 @@ When the working branch is ready for conda package pre-release ...
 5. Do steps 1 -3 for CI testing
 6. Check the CI all passes
 7. Pull the working branch to `dev` branch
+8. Verify the conda package tarball files uploaded to anaconda.org
 
-Lather rinse repeat 1-7 for until ready for next stable release.
+Lather rinse repeat 1-8 for until ready for next stable release.
 
 ### Stable release
 
