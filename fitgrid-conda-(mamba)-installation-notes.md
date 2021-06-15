@@ -2,7 +2,7 @@ Guidance for installing fitgrid into a conda environment depends on what you hav
 
 There are many factors: Intel vs. AMD CPUs, MKL vs. openblas algebra libraries, linux vs. OSX vs Windows (untested), packages on default conda channels vs. conda-forge, conda vs. mamba package installers. 
 
-Pick your poison. The conda installer is slow and left to its own devices (channel_priority=flexible) prefers default channels. The mamba package installer is (much) faster but expects conda-forge channel priority. Package versions on the conda default channels tend to be stable and out of date. Package versions on the conda-forge channel tend to be more current. The more frequent updates make bug fixes and new features available but also trigger more frequent incompatibilities among dependencies. If you don't care for the conda virtual environments, you must find compatible versions of fitgrid's roughly 400 Python and R dependencies and install them with pip install and install.packages() yourself.
+Pick your poison. The conda installer is slow and left to its own devices (channel_priority=flexible) prefers default channels. The mamba package installer is (much) faster but expects conda-forge channel priority. Package versions on the conda default channels tend to be stable and out of date. Package versions on the conda-forge channel tend to be more current. The more frequent updates make bug fixes and new features available but also trigger more frequent incompatibilities among dependencies. If you don't care for the conda virtual environments, you'll have to work out compatible versions of fitgrid's roughly 250 Python and R dependencies and install them with pip install and install.packages() by hand.
 
 Suggestions:
 
