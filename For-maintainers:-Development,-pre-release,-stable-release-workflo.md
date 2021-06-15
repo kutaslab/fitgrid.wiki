@@ -1,4 +1,4 @@
-## Notes for maintainers: How to release ... carefully
+## How to release ... carefully
 
 Releasing on github triggers actions on Zenodo and other repos and cannot easily be undone.
 
