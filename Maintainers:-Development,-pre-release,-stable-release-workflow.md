@@ -27,20 +27,21 @@ When the local working branch is ready for CI testing ...
 
 1. Verify `black --check -l 79 -S`, pytests pass, and sphinx docs build locally
 2. Push the working branch to github
-3. Check the Actions CI pass
+3. Check the Actions CI pass ... pytests pass, sphinx docs build
 
 When the working branch is ready for conda package pre-release ...
 
-4. Verify that the `.devX` of the `M.N.P.devX` version string increments the latest `.devX` on the pre-release label:
+5. Check binder builds (if not see [Fix binder](https://github.com/kutaslab/fitgrid/wiki/Fix-binder-demo-conda-environment))
+6. Verify that the `.devX` of the `M.N.P.devX` version string increments the latest `.devX` on the pre-release label:
 
     https://anaconda.org/kutaslab/fitgrid/files
 
-5. Do steps 1 -3 for CI testing
-6. Check the CI all passes
-7. Pull the working branch to `dev` branch
-8. Verify the conda package tarball files uploaded to anaconda.org
+7. Do steps 1 -3 for CI testing
+8. Check the CI all passes
+9. Pull the working branch to `dev` branch
+10. Verify the conda package tarball files uploaded to anaconda.org
 
-Lather rinse repeat 1-8 for until ready for next stable release.
+Lather rinse repeat 1-10 for until ready for next stable release.
 
 ### Stable release
 
@@ -58,7 +59,6 @@ Each step here triggers Actions CI, make sure all pass before continuing.
 
 2. Pull branch `dev` to branch `main`
    * Check Actions pass
-   * Check binder builds (if not see [Fix binder](https://github.com/kutaslab/fitgrid/wiki/Fix-binder-demo-conda-environment))
 
 3. Take a deep breath and create a new `github` stable release `M.N.P` with tag `vM.N.P`
 
